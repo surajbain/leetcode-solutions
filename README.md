@@ -764,6 +764,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0354-russian-doll-envelopes](https://github.com/surajbain/leetcode-solutions/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0363-max-sum-of-rectangle-no-larger-than-k/) | Hard |
 | [0367-valid-perfect-square](https://github.com/surajbain/leetcode-solutions/tree/main/0367-valid-perfect-square/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/surajbain/leetcode-solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -1060,6 +1061,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/surajbain/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/surajbain/leetcode-solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
