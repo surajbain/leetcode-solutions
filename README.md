@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0456-132-pattern](https://github.com/surajbain/leetcode-solutions/tree/main/0456-132-pattern/) | Medium |
 | [0475-heaters](https://github.com/surajbain/leetcode-solutions/tree/main/0475-heaters/) | Medium |
 | [0486-predict-the-winner](https://github.com/surajbain/leetcode-solutions/tree/main/0486-predict-the-winner/) | Medium |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [0628-maximum-product-of-three-numbers](https://github.com/surajbain/leetcode-solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0851-loud-and-rich](https://github.com/surajbain/leetcode-solutions/tree/main/0851-loud-and-rich/) | Medium |
 | [0877-stone-game](https://github.com/surajbain/leetcode-solutions/tree/main/0877-stone-game/) | Medium |
@@ -332,6 +333,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0315-count-of-smaller-numbers-after-self](https://github.com/surajbain/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/surajbain/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/surajbain/leetcode-solutions/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -789,6 +791,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0456-132-pattern](https://github.com/surajbain/leetcode-solutions/tree/main/0456-132-pattern/) | Medium |
 | [0475-heaters](https://github.com/surajbain/leetcode-solutions/tree/main/0475-heaters/) | Medium |
 | [0483-smallest-good-base](https://github.com/surajbain/leetcode-solutions/tree/main/0483-smallest-good-base/) | Hard |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -1091,16 +1094,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/surajbain/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/surajbain/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/surajbain/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1108,11 +1114,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0363-max-sum-of-rectangle-no-larger-than-k/) | Hard |
 | [0456-132-pattern](https://github.com/surajbain/leetcode-solutions/tree/main/0456-132-pattern/) | Medium |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/surajbain/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
+| [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
