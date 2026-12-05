@@ -167,6 +167,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/surajbain/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/surajbain/leetcode-solutions/tree/main/0367-valid-perfect-square/) | Easy |
 | [0400-nth-digit](https://github.com/surajbain/leetcode-solutions/tree/main/0400-nth-digit/) | Medium |
+| [0483-smallest-good-base](https://github.com/surajbain/leetcode-solutions/tree/main/0483-smallest-good-base/) | Hard |
 | [0486-predict-the-winner](https://github.com/surajbain/leetcode-solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/surajbain/leetcode-solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0788-rotated-digits](https://github.com/surajbain/leetcode-solutions/tree/main/0788-rotated-digits/) | Medium |
@@ -787,6 +788,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0436-find-right-interval](https://github.com/surajbain/leetcode-solutions/tree/main/0436-find-right-interval/) | Medium |
 | [0456-132-pattern](https://github.com/surajbain/leetcode-solutions/tree/main/0456-132-pattern/) | Medium |
 | [0475-heaters](https://github.com/surajbain/leetcode-solutions/tree/main/0475-heaters/) | Medium |
+| [0483-smallest-good-base](https://github.com/surajbain/leetcode-solutions/tree/main/0483-smallest-good-base/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
