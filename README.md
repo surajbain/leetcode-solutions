@@ -77,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0486-predict-the-winner](https://github.com/surajbain/leetcode-solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0528-random-pick-with-weight](https://github.com/surajbain/leetcode-solutions/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/surajbain/leetcode-solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0851-loud-and-rich](https://github.com/surajbain/leetcode-solutions/tree/main/0851-loud-and-rich/) | Medium |
 | [0877-stone-game](https://github.com/surajbain/leetcode-solutions/tree/main/0877-stone-game/) | Medium |
@@ -172,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0483-smallest-good-base](https://github.com/surajbain/leetcode-solutions/tree/main/0483-smallest-good-base/) | Hard |
 | [0486-predict-the-winner](https://github.com/surajbain/leetcode-solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0528-random-pick-with-weight](https://github.com/surajbain/leetcode-solutions/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/surajbain/leetcode-solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0788-rotated-digits](https://github.com/surajbain/leetcode-solutions/tree/main/0788-rotated-digits/) | Medium |
 | [0877-stone-game](https://github.com/surajbain/leetcode-solutions/tree/main/0877-stone-game/) | Medium |
@@ -747,6 +749,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0363-max-sum-of-rectangle-no-larger-than-k/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0528-random-pick-with-weight](https://github.com/surajbain/leetcode-solutions/tree/main/0528-random-pick-with-weight/) | Medium |
 | [1140-stone-game-ii](https://github.com/surajbain/leetcode-solutions/tree/main/1140-stone-game-ii/) | Medium |
 ## Zero-Sum Game
 | Problem Name | Difficulty |
@@ -796,6 +799,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0483-smallest-good-base](https://github.com/surajbain/leetcode-solutions/tree/main/0483-smallest-good-base/) | Hard |
 | [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0528-random-pick-with-weight](https://github.com/surajbain/leetcode-solutions/tree/main/0528-random-pick-with-weight/) | Medium |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -1138,4 +1142,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0528-random-pick-with-weight](https://github.com/surajbain/leetcode-solutions/tree/main/0528-random-pick-with-weight/) | Medium |
 <!---LeetCode Topics End-->
