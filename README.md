@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0710-random-pick-with-blacklist](https://github.com/surajbain/leetcode-solutions/tree/main/0710-random-pick-with-blacklist/) | Hard |
 | [0713-subarray-product-less-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/surajbain/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [0851-loud-and-rich](https://github.com/surajbain/leetcode-solutions/tree/main/0851-loud-and-rich/) | Medium |
 | [0877-stone-game](https://github.com/surajbain/leetcode-solutions/tree/main/0877-stone-game/) | Medium |
 | [0924-minimize-malware-spread](https://github.com/surajbain/leetcode-solutions/tree/main/0924-minimize-malware-spread/) | Hard |
@@ -286,6 +287,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0628-maximum-product-of-three-numbers](https://github.com/surajbain/leetcode-solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/surajbain/leetcode-solutions/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0710-random-pick-with-blacklist](https://github.com/surajbain/leetcode-solutions/tree/main/0710-random-pick-with-blacklist/) | Hard |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/surajbain/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/surajbain/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/surajbain/leetcode-solutions/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
@@ -761,6 +763,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0611-valid-triangle-number](https://github.com/surajbain/leetcode-solutions/tree/main/0611-valid-triangle-number/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/surajbain/leetcode-solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/surajbain/leetcode-solutions/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/surajbain/leetcode-solutions/tree/main/1697-checking-existence-of-edge-length-limited-paths/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/surajbain/leetcode-solutions/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
@@ -838,6 +841,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0710-random-pick-with-blacklist](https://github.com/surajbain/leetcode-solutions/tree/main/0710-random-pick-with-blacklist/) | Hard |
 | [0713-subarray-product-less-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/surajbain/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
