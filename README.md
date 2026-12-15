@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/surajbain/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
+| [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 | [0851-loud-and-rich](https://github.com/surajbain/leetcode-solutions/tree/main/0851-loud-and-rich/) | Medium |
 | [0877-stone-game](https://github.com/surajbain/leetcode-solutions/tree/main/0877-stone-game/) | Medium |
 | [0924-minimize-malware-spread](https://github.com/surajbain/leetcode-solutions/tree/main/0924-minimize-malware-spread/) | Hard |
@@ -842,6 +843,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/surajbain/leetcode-solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
+| [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -907,6 +909,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/surajbain/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/surajbain/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/surajbain/leetcode-solutions/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
+| [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1153,6 +1156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0315-count-of-smaller-numbers-after-self](https://github.com/surajbain/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/surajbain/leetcode-solutions/tree/main/0327-count-of-range-sum/) | Hard |
 | [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
+| [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1168,6 +1172,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0456-132-pattern](https://github.com/surajbain/leetcode-solutions/tree/main/0456-132-pattern/) | Medium |
 | [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
