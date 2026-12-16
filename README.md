@@ -784,6 +784,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0528-random-pick-with-weight](https://github.com/surajbain/leetcode-solutions/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/surajbain/leetcode-solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0731-my-calendar-ii](https://github.com/surajbain/leetcode-solutions/tree/main/0731-my-calendar-ii/) | Medium |
+| [0732-my-calendar-iii](https://github.com/surajbain/leetcode-solutions/tree/main/0732-my-calendar-iii/) | Hard |
 | [1140-stone-game-ii](https://github.com/surajbain/leetcode-solutions/tree/main/1140-stone-game-ii/) | Medium |
 ## Zero-Sum Game
 | Problem Name | Difficulty |
@@ -847,6 +848,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0719-find-k-th-smallest-pair-distance](https://github.com/surajbain/leetcode-solutions/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 | [0731-my-calendar-ii](https://github.com/surajbain/leetcode-solutions/tree/main/0731-my-calendar-ii/) | Medium |
+| [0732-my-calendar-iii](https://github.com/surajbain/leetcode-solutions/tree/main/0732-my-calendar-iii/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -914,6 +916,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0449-serialize-and-deserialize-bst](https://github.com/surajbain/leetcode-solutions/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
 | [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 | [0731-my-calendar-ii](https://github.com/surajbain/leetcode-solutions/tree/main/0731-my-calendar-ii/) | Medium |
+| [0732-my-calendar-iii](https://github.com/surajbain/leetcode-solutions/tree/main/0732-my-calendar-iii/) | Hard |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1162,6 +1165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0493-reverse-pairs](https://github.com/surajbain/leetcode-solutions/tree/main/0493-reverse-pairs/) | Hard |
 | [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 | [0731-my-calendar-ii](https://github.com/surajbain/leetcode-solutions/tree/main/0731-my-calendar-ii/) | Medium |
+| [0732-my-calendar-iii](https://github.com/surajbain/leetcode-solutions/tree/main/0732-my-calendar-iii/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1179,6 +1183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/surajbain/leetcode-solutions/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
 | [0729-my-calendar-i](https://github.com/surajbain/leetcode-solutions/tree/main/0729-my-calendar-i/) | Medium |
 | [0731-my-calendar-ii](https://github.com/surajbain/leetcode-solutions/tree/main/0731-my-calendar-ii/) | Medium |
+| [0732-my-calendar-iii](https://github.com/surajbain/leetcode-solutions/tree/main/0732-my-calendar-iii/) | Hard |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
