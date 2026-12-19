@@ -198,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0710-random-pick-with-blacklist](https://github.com/surajbain/leetcode-solutions/tree/main/0710-random-pick-with-blacklist/) | Hard |
 | [0754-reach-a-number](https://github.com/surajbain/leetcode-solutions/tree/main/0754-reach-a-number/) | Medium |
 | [0788-rotated-digits](https://github.com/surajbain/leetcode-solutions/tree/main/0788-rotated-digits/) | Medium |
+| [0793-preimage-size-of-factorial-zeroes-function](https://github.com/surajbain/leetcode-solutions/tree/main/0793-preimage-size-of-factorial-zeroes-function/) | Hard |
 | [0877-stone-game](https://github.com/surajbain/leetcode-solutions/tree/main/0877-stone-game/) | Medium |
 | [0913-cat-and-mouse](https://github.com/surajbain/leetcode-solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [0989-add-to-array-form-of-integer](https://github.com/surajbain/leetcode-solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
@@ -872,6 +873,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0778-swim-in-rising-water](https://github.com/surajbain/leetcode-solutions/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0786-k-th-smallest-prime-fraction](https://github.com/surajbain/leetcode-solutions/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
 | [0792-number-of-matching-subsequences](https://github.com/surajbain/leetcode-solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
+| [0793-preimage-size-of-factorial-zeroes-function](https://github.com/surajbain/leetcode-solutions/tree/main/0793-preimage-size-of-factorial-zeroes-function/) | Hard |
 | [1782-count-pairs-of-nodes](https://github.com/surajbain/leetcode-solutions/tree/main/1782-count-pairs-of-nodes/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
